@@ -56,6 +56,9 @@ def train(X, y, learning_rate=0.3, epochs=500, lam=0, return_losses=False):
         b -= learning_rate * db
 
     if return_losses:
+        P = softmax(X @ W + b)
+        final_loss = cross_entropy(P, y) + (lam / 2) * np.sum(W**2)
+        losses.append(final_loss)
         return W, b, losses
 
     return W, b
