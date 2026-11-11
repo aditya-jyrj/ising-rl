@@ -43,7 +43,7 @@ for BJ in BJ_values:
     X_ising = np.zeros((n_images, 784), dtype=np.float32)
 
     for i in range(n_images):
-        X_ising[i] = ut.ising_features(
+        X_ising[i] = ut.generate_features(
             X[i], BJ, Balpha,
             sweeps=sweeps,
             n_samples=n_samples,

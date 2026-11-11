@@ -115,7 +115,7 @@ def structure_factor(lattice):
 def image_to_magnetic_field(image, Balpha):
     return Balpha * (2 * image - 1)
 
-def ising_features(image, BJ, Balpha, sweeps=10000, n_samples=100, interval=10, L=28):
+def generate_features(image, BJ, Balpha, sweeps=10000, n_samples=100, interval=10, L=28):
     image = image.reshape(L, L)
     H = image_to_magnetic_field(image, Balpha)
     lattice = generate_lattice(L)
