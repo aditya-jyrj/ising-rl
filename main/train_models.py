@@ -1,38 +1,29 @@
 import numpy as np
 import utils as ut
 import time
-import os
+from pathlib import Path
 
-# Physical parameters
-BJ_values = [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.7, 1.0, 1.5, 2.0, 3.0]
-Balpha = 1.0
+dataset_dir = Path("datasets")
+model_dir = Path("models")
 
-# Monte Carlo parameters
-sweeps = 20000
-n_samples = 100
-interval = 50
+dataset_files = sorted(dataset_dir.glob("*.npz"))
 
 # training parameters
 learning_rate = 0.05
 epochs = 5000
 lam = 0
 
-n_images = 70000
-os.makedirs("models", exist_ok=True)
-
-for BJ in BJ_values:
-    data = f"BJ{BJ}_Balpha{Balpha}_{n_images}_{sweeps}_{n_samples}_{interval}.npz"
-    print(f"data = {data}\n")
+for dataset_file in dataset_files:
 
     # check if model already exists
-    filename = f"models/{data}"
-
-    if os.path.exists(filename):
-        print(f"Skipping BJ={BJ}: model already exists")
+    model_file = model_dir / dataset_file.name
+    if model_file.exists():
+        print(f"Skipping {dataset_file.name}: model already exists")
         continue
+    print("")
 
-    # load and prepare data
-    with np.load(f"datasets/{data}") as dataset:
+    # load dataset
+    with np.load(dataset_file) as dataset:
         X = dataset["X"]
         y = dataset["y"]
         BJ = float(dataset["BJ"])
@@ -58,14 +49,14 @@ for BJ in BJ_values:
     print(f"beta J = {BJ}")
     print(f"beta alpha = {Balpha}\n")
 
-    print("NaN values:", np.isnan(X_train).any())
-    print("Infinite values:", np.isinf(X_train).any(), "\n")
-
-    print("Maximum absolute value:", np.max(np.abs(X_train)))
-    print("Mean absolute value:", np.mean(np.abs(X_train)), "\n")
+    print("Training NaNs:", np.isnan(X_train).any())
+    print("Training infinities:", np.isinf(X_train).any(), "\n")
 
     print("Validation NaNs:", np.isnan(X_val).any())
     print("Validation infinities:", np.isinf(X_val).any(), "\n")
+
+    print("Maximum absolute value:", np.max(np.abs(X_train)))
+    print("Mean absolute value:", np.mean(np.abs(X_train)), "\n")
 
     # train model
     start = time.perf_counter()
@@ -94,7 +85,7 @@ for BJ in BJ_values:
 
     # save file
     np.savez_compressed(
-        filename,
+        model_file,
         W=W,
         b=b,
         mean=mean,
