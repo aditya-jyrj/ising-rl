@@ -22,3 +22,8 @@
   - symmetry and machine learning are related
 
 - if we have the time, can try XY model.
+
+
+To do:
+- put train_models.py into a python notebook
+- notebook to examine one single run
