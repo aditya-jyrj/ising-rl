@@ -23,7 +23,16 @@
 
 - if we have the time, can try XY model.
 
+Default params:
+- sweeps = 10000
+- n_samples = 100
+- interval = 50
 
-To do:
-- put train_models.py into a python notebook
-- notebook to examine one single run
+- learning_rate = 0.05
+- epochs = 5000
+- lam = 0
+
+Updates:
+- retraining the following at learning rate of 0.0025 instead of 0.05 due to poor convergence. hence epochs is doubled from 5000 to 10000 The modified datasets are:
+  - BJ, Ba = 2, 1
+  - 1, 0.5
