@@ -1,0 +1,727 @@
+
+Training BJ=0.0, Balpha=0.5, lambda=1e-05
+Train: 97.16%
+Validation: 94.68%
+Time: 34.56 min
+
+Training BJ=0.0, Balpha=1.0, lambda=1e-05
+Train: 97.54%
+Validation: 95.31%
+Time: 34.38 min
+
+Training BJ=0.0, Balpha=2.0, lambda=1e-05
+Train: 97.53%
+Validation: 95.48%
+Time: 34.46 min
+
+Training BJ=0.1, Balpha=0.5, lambda=1e-05
+Train: 97.22%
+Validation: 94.91%
+Time: 34.65 min
+
+Training BJ=0.1, Balpha=1.0, lambda=1e-05
+Train: 97.46%
+Validation: 95.20%
+Time: 34.58 min
+
+Training BJ=0.1, Balpha=2.0, lambda=1e-05
+Train: 97.47%
+Validation: 95.45%
+Time: 34.56 min
+
+Training BJ=0.2, Balpha=0.5, lambda=1e-05
+Train: 97.33%
+Validation: 94.93%
+Time: 34.42 min
+
+Training BJ=0.2, Balpha=1.0, lambda=1e-05
+Train: 97.48%
+Validation: 95.23%
+Time: 34.59 min
+
+Training BJ=0.2, Balpha=2.0, lambda=1e-05
+Train: 97.47%
+Validation: 95.51%
+Time: 34.49 min
+
+Training BJ=0.3, Balpha=0.5, lambda=1e-05
+Train: 97.12%
+Validation: 94.92%
+Time: 34.46 min
+
+Training BJ=0.3, Balpha=1.0, lambda=1e-05
+Train: 97.37%
+Validation: 95.15%
+Time: 34.51 min
+
+Training BJ=0.3, Balpha=2.0, lambda=1e-05
+Train: 97.47%
+Validation: 95.58%
+Time: 34.45 min
+
+Training BJ=0.4, Balpha=0.5, lambda=1e-05
+Train: 96.73%
+Validation: 94.73%
+Time: 34.61 min
+
+Training BJ=0.4, Balpha=1.0, lambda=1e-05
+Train: 97.23%
+Validation: 95.26%
+Time: 34.62 min
+
+Training BJ=0.4, Balpha=2.0, lambda=1e-05
+Train: 97.42%
+Validation: 95.31%
+Time: 34.50 min
+
+Training BJ=0.5, Balpha=0.5, lambda=1e-05
+Train: 95.87%
+Validation: 94.33%
+Time: 34.59 min
+
+Training BJ=0.5, Balpha=1.0, lambda=1e-05
+Train: 96.95%
+Validation: 94.96%
+Time: 34.46 min
+
+Training BJ=0.5, Balpha=2.0, lambda=1e-05
+Train: 97.34%
+Validation: 95.30%
+Time: 34.65 min
+
+Training BJ=0.7, Balpha=0.5, lambda=1e-05
+Train: 94.28%
+Validation: 93.46%
+Time: 34.59 min
+
+Training BJ=0.7, Balpha=1.0, lambda=1e-05
+Train: 95.97%
+Validation: 94.07%
+Time: 34.51 min
+
+Training BJ=0.7, Balpha=2.0, lambda=1e-05
+Train: 97.08%
+Validation: 94.91%
+Time: 34.55 min
+
+Training BJ=1.0, Balpha=0.5, lambda=1e-05
+Train: 93.62%
+Validation: 92.91%
+Time: 34.63 min
+
+Training BJ=1.0, Balpha=1.0, lambda=1e-05
+Train: 94.73%
+Validation: 93.24%
+Time: 34.55 min
+
+Training BJ=1.0, Balpha=2.0, lambda=1e-05
+Train: 96.34%
+Validation: 94.16%
+Time: 34.43 min
+
+Training BJ=1.5, Balpha=0.5, lambda=1e-05
+Train: 93.42%
+Validation: 92.85%
+Time: 34.48 min
+
+Training BJ=1.5, Balpha=1.0, lambda=1e-05
+Train: 94.01%
+Validation: 93.07%
+Time: 34.52 min
+
+Training BJ=1.5, Balpha=2.0, lambda=1e-05
+Train: 95.41%
+Validation: 93.46%
+Time: 34.71 min
+
+Training BJ=2.0, Balpha=1.0, lambda=1e-05
+Train: 93.75%
+Validation: 92.92%
+Time: 34.89 min
+
+Training BJ=3.0, Balpha=1.0, lambda=1e-05
+Train: 93.52%
+Validation: 92.80%
+Time: 34.71 min
+
+Training BJ=0.0, Balpha=0.5, lambda=0.0001
+Train: 97.14%
+Validation: 94.68%
+Time: 35.01 min
+
+Training BJ=0.0, Balpha=1.0, lambda=0.0001
+Train: 97.52%
+Validation: 95.30%
+Time: 34.47 min
+
+Training BJ=0.0, Balpha=2.0, lambda=0.0001
+Train: 97.52%
+Validation: 95.47%
+Time: 34.54 min
+
+Training BJ=0.1, Balpha=0.5, lambda=0.0001
+Train: 97.21%
+Validation: 94.91%
+Time: 34.54 min
+
+Training BJ=0.1, Balpha=1.0, lambda=0.0001
+Train: 97.46%
+Validation: 95.19%
+Time: 34.56 min
+
+Training BJ=0.1, Balpha=2.0, lambda=0.0001
+Train: 97.47%
+Validation: 95.44%
+Time: 34.56 min
+
+Training BJ=0.2, Balpha=0.5, lambda=0.0001
+Train: 97.32%
+Validation: 94.95%
+Time: 34.39 min
+
+Training BJ=0.2, Balpha=1.0, lambda=0.0001
+Train: 97.46%
+Validation: 95.24%
+Time: 34.57 min
+
+Training BJ=0.2, Balpha=2.0, lambda=0.0001
+Train: 97.47%
+Validation: 95.47%
+Time: 34.47 min
+
+Training BJ=0.3, Balpha=0.5, lambda=0.0001
+Train: 97.11%
+Validation: 94.94%
+Time: 34.56 min
+
+Training BJ=0.3, Balpha=1.0, lambda=0.0001
+Train: 97.36%
+Validation: 95.17%
+Time: 34.59 min
+
+Training BJ=0.3, Balpha=2.0, lambda=0.0001
+Train: 97.46%
+Validation: 95.57%
+Time: 34.42 min
+
+Training BJ=0.4, Balpha=0.5, lambda=0.0001
+Train: 96.73%
+Validation: 94.76%
+Time: 34.56 min
+
+Training BJ=0.4, Balpha=1.0, lambda=0.0001
+Train: 97.22%
+Validation: 95.26%
+Time: 34.56 min
+
+Training BJ=0.4, Balpha=2.0, lambda=0.0001
+Train: 97.41%
+Validation: 95.33%
+Time: 34.62 min
+
+Training BJ=0.5, Balpha=0.5, lambda=0.0001
+Train: 95.86%
+Validation: 94.34%
+Time: 34.66 min
+
+Training BJ=0.5, Balpha=1.0, lambda=0.0001
+Train: 96.93%
+Validation: 94.97%
+Time: 34.55 min
+
+Training BJ=0.5, Balpha=2.0, lambda=0.0001
+Train: 97.34%
+Validation: 95.29%
+Time: 34.49 min
+
+Training BJ=0.7, Balpha=0.5, lambda=0.0001
+Train: 94.27%
+Validation: 93.46%
+Time: 34.24 min
+
+Training BJ=0.7, Balpha=1.0, lambda=0.0001
+Train: 95.97%
+Validation: 94.08%
+Time: 34.37 min
+
+Training BJ=0.7, Balpha=2.0, lambda=0.0001
+Train: 97.07%
+Validation: 94.94%
+Time: 34.27 min
+
+Training BJ=1.0, Balpha=0.5, lambda=0.0001
+Train: 93.62%
+Validation: 92.92%
+Time: 34.39 min
+
+Training BJ=1.0, Balpha=1.0, lambda=0.0001
+Train: 94.72%
+Validation: 93.23%
+Time: 34.33 min
+
+Training BJ=1.0, Balpha=2.0, lambda=0.0001
+Train: 96.33%
+Validation: 94.16%
+Time: 34.42 min
+
+Training BJ=1.5, Balpha=0.5, lambda=0.0001
+Train: 93.41%
+Validation: 92.85%
+Time: 34.39 min
+
+Training BJ=1.5, Balpha=1.0, lambda=0.0001
+Train: 94.01%
+Validation: 93.08%
+Time: 34.36 min
+
+Training BJ=1.5, Balpha=2.0, lambda=0.0001
+Train: 95.40%
+Validation: 93.46%
+Time: 34.36 min
+
+Training BJ=2.0, Balpha=1.0, lambda=0.0001
+Train: 93.74%
+Validation: 92.91%
+Time: 34.29 min
+
+Training BJ=3.0, Balpha=1.0, lambda=0.0001
+Train: 93.51%
+Validation: 92.79%
+Time: 34.37 min
+
+Training BJ=0.0, Balpha=0.5, lambda=0.001
+Train: 97.04%
+Validation: 94.74%
+Time: 34.40 min
+
+Training BJ=0.0, Balpha=1.0, lambda=0.001
+Train: 97.40%
+Validation: 95.39%
+Time: 34.48 min
+
+Training BJ=0.0, Balpha=2.0, lambda=0.001
+Train: 97.41%
+Validation: 95.51%
+Time: 34.63 min
+
+Training BJ=0.1, Balpha=0.5, lambda=0.001
+Train: 97.12%
+Validation: 94.94%
+Time: 34.77 min
+
+Training BJ=0.1, Balpha=1.0, lambda=0.001
+Train: 97.37%
+Validation: 95.15%
+Time: 34.38 min
+
+Training BJ=0.1, Balpha=2.0, lambda=0.001
+Train: 97.37%
+Validation: 95.42%
+Time: 34.34 min
+
+Training BJ=0.2, Balpha=0.5, lambda=0.001
+Train: 97.21%
+Validation: 95.00%
+Time: 34.43 min
+
+Training BJ=0.2, Balpha=1.0, lambda=0.001
+Train: 97.37%
+Validation: 95.35%
+Time: 34.37 min
+
+Training BJ=0.2, Balpha=2.0, lambda=0.001
+Train: 97.36%
+Validation: 95.49%
+Time: 34.41 min
+
+Training BJ=0.3, Balpha=0.5, lambda=0.001
+Train: 96.99%
+Validation: 94.98%
+Time: 34.37 min
+
+Training BJ=0.3, Balpha=1.0, lambda=0.001
+Train: 97.25%
+Validation: 95.19%
+Time: 34.28 min
+
+Training BJ=0.3, Balpha=2.0, lambda=0.001
+Train: 97.36%
+Validation: 95.55%
+Time: 34.42 min
+
+Training BJ=0.4, Balpha=0.5, lambda=0.001
+Train: 96.63%
+Validation: 94.82%
+Time: 34.39 min
+
+Training BJ=0.4, Balpha=1.0, lambda=0.001
+Train: 97.13%
+Validation: 95.20%
+Time: 34.47 min
+
+Training BJ=0.4, Balpha=2.0, lambda=0.001
+Train: 97.32%
+Validation: 95.32%
+Time: 34.27 min
+
+Training BJ=0.5, Balpha=0.5, lambda=0.001
+Train: 95.75%
+Validation: 94.38%
+Time: 34.38 min
+
+Training BJ=0.5, Balpha=1.0, lambda=0.001
+Train: 96.81%
+Validation: 94.95%
+Time: 34.38 min
+
+Training BJ=0.5, Balpha=2.0, lambda=0.001
+Train: 97.24%
+Validation: 95.32%
+Time: 34.41 min
+
+Training BJ=0.7, Balpha=0.5, lambda=0.001
+Train: 94.17%
+Validation: 93.45%
+Time: 34.47 min
+
+Training BJ=0.7, Balpha=1.0, lambda=0.001
+Train: 95.82%
+Validation: 94.07%
+Time: 34.38 min
+
+Training BJ=0.7, Balpha=2.0, lambda=0.001
+Train: 96.97%
+Validation: 94.96%
+Time: 34.50 min
+
+Training BJ=1.0, Balpha=0.5, lambda=0.001
+Train: 93.51%
+Validation: 92.89%
+Time: 34.39 min
+
+Training BJ=1.0, Balpha=1.0, lambda=0.001
+Train: 94.61%
+Validation: 93.29%
+Time: 34.37 min
+
+Training BJ=1.0, Balpha=2.0, lambda=0.001
+Train: 96.22%
+Validation: 94.17%
+Time: 34.46 min
+
+Training BJ=1.5, Balpha=0.5, lambda=0.001
+Train: 93.32%
+Validation: 92.83%
+Time: 34.30 min
+
+Training BJ=1.5, Balpha=1.0, lambda=0.001
+Train: 93.87%
+Validation: 93.06%
+Time: 34.35 min
+
+Training BJ=1.5, Balpha=2.0, lambda=0.001
+Train: 95.30%
+Validation: 93.42%
+Time: 34.60 min
+
+Training BJ=2.0, Balpha=1.0, lambda=0.001
+Train: 93.67%
+Validation: 92.82%
+Time: 34.47 min
+
+Training BJ=3.0, Balpha=1.0, lambda=0.001
+Train: 93.41%
+Validation: 92.77%
+Time: 34.34 min
+
+Training BJ=0.0, Balpha=0.5, lambda=0.01
+Train: 96.09%
+Validation: 94.77%
+Time: 34.47 min
+
+Training BJ=0.0, Balpha=1.0, lambda=0.01
+Train: 96.49%
+Validation: 95.40%
+Time: 34.48 min
+
+Training BJ=0.0, Balpha=2.0, lambda=0.01
+Train: 96.51%
+Validation: 95.44%
+Time: 34.45 min
+
+Training BJ=0.1, Balpha=0.5, lambda=0.01
+Train: 96.26%
+Validation: 95.07%
+Time: 34.30 min
+
+Training BJ=0.1, Balpha=1.0, lambda=0.01
+Train: 96.47%
+Validation: 95.32%
+Time: 34.28 min
+
+Training BJ=0.1, Balpha=2.0, lambda=0.01
+Train: 96.59%
+Validation: 95.56%
+Time: 34.44 min
+
+Training BJ=0.2, Balpha=0.5, lambda=0.01
+Train: 96.27%
+Validation: 95.22%
+Time: 34.40 min
+
+Training BJ=0.2, Balpha=1.0, lambda=0.01
+Train: 96.46%
+Validation: 95.36%
+Time: 34.74 min
+
+Training BJ=0.2, Balpha=2.0, lambda=0.01
+Train: 96.52%
+Validation: 95.53%
+Time: 34.59 min
+
+Training BJ=0.3, Balpha=0.5, lambda=0.01
+Train: 96.06%
+Validation: 95.09%
+Time: 34.29 min
+
+Training BJ=0.3, Balpha=1.0, lambda=0.01
+Train: 96.36%
+Validation: 95.34%
+Time: 34.40 min
+
+Training BJ=0.3, Balpha=2.0, lambda=0.01
+Train: 96.50%
+Validation: 95.44%
+Time: 34.31 min
+
+Training BJ=0.4, Balpha=0.5, lambda=0.01
+Train: 95.74%
+Validation: 94.65%
+Time: 34.35 min
+
+Training BJ=0.4, Balpha=1.0, lambda=0.01
+Train: 96.24%
+Validation: 95.24%
+Time: 34.37 min
+
+Training BJ=0.4, Balpha=2.0, lambda=0.01
+Train: 96.46%
+Validation: 95.30%
+Time: 34.36 min
+
+Training BJ=0.5, Balpha=0.5, lambda=0.01
+Train: 94.81%
+Validation: 94.10%
+Time: 34.41 min
+
+Training BJ=0.5, Balpha=1.0, lambda=0.01
+Train: 95.86%
+Validation: 95.00%
+Time: 34.32 min
+
+Training BJ=0.5, Balpha=2.0, lambda=0.01
+Train: 96.40%
+Validation: 95.29%
+Time: 34.38 min
+
+Training BJ=0.7, Balpha=0.5, lambda=0.01
+Train: 93.28%
+Validation: 93.39%
+Time: 34.29 min
+
+Training BJ=0.7, Balpha=1.0, lambda=0.01
+Train: 94.87%
+Validation: 94.06%
+Time: 34.35 min
+
+Training BJ=0.7, Balpha=2.0, lambda=0.01
+Train: 96.01%
+Validation: 95.09%
+Time: 34.38 min
+
+Training BJ=1.0, Balpha=0.5, lambda=0.01
+Train: 92.69%
+Validation: 92.67%
+Time: 34.24 min
+
+Training BJ=1.0, Balpha=1.0, lambda=0.01
+Train: 93.67%
+Validation: 93.25%
+Time: 34.40 min
+
+Training BJ=1.0, Balpha=2.0, lambda=0.01
+Train: 95.31%
+Validation: 94.18%
+Time: 34.36 min
+
+Training BJ=1.5, Balpha=0.5, lambda=0.01
+Train: 92.52%
+Validation: 92.60%
+Time: 34.37 min
+
+Training BJ=1.5, Balpha=1.0, lambda=0.01
+Train: 92.99%
+Validation: 92.86%
+Time: 34.27 min
+
+Training BJ=1.5, Balpha=2.0, lambda=0.01
+Train: 94.33%
+Validation: 93.42%
+Time: 34.40 min
+
+Training BJ=2.0, Balpha=1.0, lambda=0.01
+Train: 92.83%
+Validation: 92.60%
+Time: 34.35 min
+
+Training BJ=3.0, Balpha=1.0, lambda=0.01
+Train: 92.63%
+Validation: 92.62%
+Time: 34.36 min
+
+Training BJ=0.0, Balpha=0.5, lambda=0.1
+Train: 94.06%
+Validation: 94.02%
+Time: 34.34 min
+
+Training BJ=0.0, Balpha=1.0, lambda=0.1
+Train: 94.54%
+Validation: 94.60%
+Time: 34.34 min
+
+Training BJ=0.0, Balpha=2.0, lambda=0.1
+Train: 94.54%
+Validation: 94.66%
+Time: 34.35 min
+
+Training BJ=0.1, Balpha=0.5, lambda=0.1
+Train: 94.24%
+Validation: 94.27%
+Time: 34.32 min
+
+Training BJ=0.1, Balpha=1.0, lambda=0.1
+Train: 94.57%
+Validation: 94.60%
+Time: 34.38 min
+
+Training BJ=0.1, Balpha=2.0, lambda=0.1
+Train: 94.57%
+Validation: 94.68%
+Time: 34.25 min
+
+Training BJ=0.2, Balpha=0.5, lambda=0.1
+Train: 94.24%
+Validation: 94.34%
+Time: 34.38 min
+
+Training BJ=0.2, Balpha=1.0, lambda=0.1
+Train: 94.48%
+Validation: 94.50%
+Time: 34.41 min
+
+Training BJ=0.2, Balpha=2.0, lambda=0.1
+Train: 94.51%
+Validation: 94.72%
+Time: 34.31 min
+
+Training BJ=0.3, Balpha=0.5, lambda=0.1
+Train: 93.99%
+Validation: 94.00%
+Time: 34.45 min
+
+Training BJ=0.3, Balpha=1.0, lambda=0.1
+Train: 94.39%
+Validation: 94.62%
+Time: 34.70 min
+
+Training BJ=0.3, Balpha=2.0, lambda=0.1
+Train: 94.60%
+Validation: 94.72%
+Time: 34.76 min
+
+Training BJ=0.4, Balpha=0.5, lambda=0.1
+Train: 93.47%
+Validation: 93.64%
+Time: 34.73 min
+
+Training BJ=0.4, Balpha=1.0, lambda=0.1
+Train: 94.19%
+Validation: 94.24%
+Time: 34.32 min
+
+Training BJ=0.4, Balpha=2.0, lambda=0.1
+Train: 94.47%
+Validation: 94.53%
+Time: 34.48 min
+
+Training BJ=0.5, Balpha=0.5, lambda=0.1
+Train: 92.63%
+Validation: 93.03%
+Time: 34.34 min
+
+Training BJ=0.5, Balpha=1.0, lambda=0.1
+Train: 93.69%
+Validation: 94.09%
+Time: 34.49 min
+
+Training BJ=0.5, Balpha=2.0, lambda=0.1
+Train: 94.41%
+Validation: 94.51%
+Time: 34.34 min
+
+Training BJ=0.7, Balpha=0.5, lambda=0.1
+Train: 91.05%
+Validation: 91.60%
+Time: 34.42 min
+
+Training BJ=0.7, Balpha=1.0, lambda=0.1
+Train: 92.68%
+Validation: 92.89%
+Time: 34.40 min
+
+Training BJ=0.7, Balpha=2.0, lambda=0.1
+Train: 93.94%
+Validation: 94.22%
+Time: 34.27 min
+
+Training BJ=1.0, Balpha=0.5, lambda=0.1
+Train: 90.49%
+Validation: 91.13%
+Time: 34.36 min
+
+Training BJ=1.0, Balpha=1.0, lambda=0.1
+Train: 91.39%
+Validation: 91.82%
+Time: 34.31 min
+
+Training BJ=1.0, Balpha=2.0, lambda=0.1
+Train: 93.17%
+Validation: 93.30%
+Time: 34.41 min
+
+Training BJ=1.5, Balpha=0.5, lambda=0.1
+Train: 90.35%
+Validation: 91.05%
+Time: 34.31 min
+
+Training BJ=1.5, Balpha=1.0, lambda=0.1
+Train: 90.63%
+Validation: 91.19%
+Time: 34.38 min
+
+Training BJ=1.5, Balpha=2.0, lambda=0.1
+Train: 92.07%
+Validation: 92.38%
+Time: 34.48 min
+
+Training BJ=2.0, Balpha=1.0, lambda=0.1
+Train: 90.52%
+Validation: 91.13%
+Time: 34.54 min
+
+Training BJ=3.0, Balpha=1.0, lambda=0.1
+Train: 90.42%
+Validation: 91.03%
+Time: 34.41 min
+
+Finished all regularisation experiments.
